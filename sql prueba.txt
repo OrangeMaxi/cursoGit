@@ -1,0 +1,3 @@
+select *
+from base.tabla 
+where fecha = hoy
